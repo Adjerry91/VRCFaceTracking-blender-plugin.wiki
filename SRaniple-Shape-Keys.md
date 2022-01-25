@@ -1,10 +1,10 @@
 # Intro
 
-VRCFacetracking blender plugin is following SRaniple blendShapes, Shape Keys, for Facetracking.
+Blend shapes, also know as shape keys, are used to morph mesh object to different shapes. VRCFacetracking provides the parameters to drive the animators to control these blend shapes to provide face tracking control to an avatar. VRCFacetracking follows [Vive SRanipal documentation](https://developer-express.vive.com/resources/vive-sense/eye-and-facial-tracking-sdk/download/latest/) for the parameter controls. Naming of the shape keys is not required to make the mod work. The mod only controls parameters to be used in the animators of an avatar. A fully SRanipal compatible avatar has 55 blend shapes so reassigning blend shapes in animations would be time consuming, therefore it is recommended to follow the SRanipal standard of naming (Case and Underscore sensitive) as it will allow better compatibility. The following `SRanipal Eye Shapes` and `SRanipal Face Shapes` sections will cover all the descriptions of the shapes. 
 
-# SRaniple Eye Shapes
+# SRanipal Eye Shapes
 
-Eye tracking blend shapes are for non-eye parts of the face. Eye ball rotations should be weighted on a bone transforms to be animated. SRanipal eye tracking can control 16 blendShapes as follows:
+Eye tracking blend shapes are for non-eye parts of the face. Eye ball rotations should be weighted on a bone transforms to be animated. SRanipal eye tracking can control 18 blendShapes as follows:
 
 | Eye_Left_squeeze                          |                           Description                              |
 |:-------------------------------------|--------------------------------------------------------------------|
@@ -62,15 +62,23 @@ Eye tracking blend shapes are for non-eye parts of the face. Eye ball rotations 
 |:-------------------------------------|--------------------------------------------------------------------|
 |  ![](https://imgur.com/vc3VcvI.jpg)  |This blendShape will open avatar’s left eye wide, it should be done when Eye_Blink_Left = 0.|
 
-| Eyes_Dilation                         |                           Description                              |
+| Eye_Left_Dilation                         |                           Description                              |
 |:-------------------------------------|--------------------------------------------------------------------|
-|                                      |This blendShape will change pupil to larger state|
+|                                      |This blendShape will change left pupil to larger state|
 
-| Eyes_Constrict                        |                           Description                              |
+| Eye_Left_Constrict                        |                           Description                              |
 |:-------------------------------------|--------------------------------------------------------------------|
-|                                      |This blendShape will change pupil to smaller state|
+|                                      |This blendShape will change left pupil to smaller state|
 
-# SRaniple Lip Shapes
+| Eye_Right_Dilation                         |                           Description                              |
+|:-------------------------------------|--------------------------------------------------------------------|
+|                                      |This blendShape will change right pupil to larger state|
+
+| Eye_Right_Constrict                        |                           Description                              |
+|:-------------------------------------|--------------------------------------------------------------------|
+|                                      |This blendShape will change right pupil to smaller state|
+
+# SRanipal Lip Shapes
 
 Through SRanipal’s lip-tracking features, an avatar’s blendShape values can be animated with the player’s lip movement. A compatible avatar for SRanipal  38 blendshapes (37 + 1 no detect). Demonstrated in this section.
 
@@ -242,4 +250,3 @@ Note: Blendshape name with prefix annotation “*” means that it is composed o
 5. Go to edit mode "tab" and "alt + H" to bring back the hidden faces
 6. Then sculpt with weight of 1 with the shape key
 ![](https://i.gyazo.com/124de7eb2fc5b0a06547d19b8785cbe3.gif)
-
